@@ -1,0 +1,32 @@
+
+COMPUTER FUNDAMENTALS
+
+1. CPU
+CPU stands for Central Processing Unit.
+It executes instructions and processes data.
+
+2. RAM
+RAM is temporary memory used by running programs.
+
+3. ROM
+ROM stores instructions that are retained without power.
+
+4. HARD DISK / SSD
+Used for permanent data storage.
+
+5. OPERATING SYSTEM
+An operating system manages hardware and software.
+Examples: Windows, Linux and macOS.
+
+6. FILE
+A file stores information such as text, images or programs.
+
+7. FOLDER
+A folder is used to organize files.
+
+8. FILE EXTENSIONS
+.txt - Text file
+.py - Python file
+.pdf - PDF document
+.jpg - Image file
+.exe - Executable file
